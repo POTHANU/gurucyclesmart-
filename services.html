@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services & Location | Guru Cycles Mart</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="mouse-glow"></div>
+
+    <div class="preloader">
+        <h1 class="preloader-text">SERVICES</h1>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="assets/logo.jpg" alt="Logo" style="height: 32px; width: auto; filter: invert(1);">
+            GURU CYCLES <span class="text-red">MART</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="products.html" class="nav-link">Bicycles</a>
+            <a href="services.html" class="nav-link active">Service & Location</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <a href="https://wa.me/918688750044" target="_blank" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Chat Now</a>
+        </div>
+    </nav>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <header class="page-header">
+                <div class="container">
+                    <h1>Expert <span class="text-red">Service</span></h1>
+                    <p>Comprehensive repair and maintenance services by certified mechanics.</p>
+                </div>
+            </header>
+
+            <!-- Service Section -->
+            <section class="service-section">
+                <div class="container">
+                    <div class="service-grid">
+                        <div class="service-content">
+                            <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">What We <span class="text-gradient">Offer</span></h2>
+                            <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 40px; line-height: 1.6;">
+                                Bring your cycle back to life. Our expert mechanics ensure your ride is always smooth, safe, and ready for the next adventure.
+                            </p>
+                            <div class="service-features">
+                                <div class="feature-item">
+                                    <div class="feature-icon"><i class="fa-solid fa-wrench"></i></div>
+                                    <div class="feature-text">
+                                        <h4>General Servicing</h4>
+                                        <p>Complete checkup, cleaning, and tuning of gears and brakes.</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-icon"><i class="fa-solid fa-gear"></i></div>
+                                    <div class="feature-text">
+                                        <h4>Parts Replacement</h4>
+                                        <p>Genuine spare parts for all major brands including Shimano.</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                                    <div class="feature-text">
+                                        <h4>E-Bike Diagnostics</h4>
+                                        <p>Battery checking, motor tuning, and electrical repairs.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-visual" style="perspective: 1000px;">
+                            <!-- Premium Service Image Placeholder - Add class for tilt -->
+                            <div class="product-card" style="padding: 0; border: none; background: transparent; height: 500px; box-shadow: var(--shadow-md);">
+                                <img src="assets/service_image.png" alt="Premium Bicycle Servicing" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px; opacity: 0.8;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Location Section -->
+            <section class="service-section" style="border-top: 1px solid var(--glass-border); background: var(--bg-panel);">
+                <div class="container">
+                    <h2 class="section-title">Our <span class="text-red">Location</span></h2>
+                    <div class="contact-grid">
+                        <div class="contact-card">
+                            <h3>Showroom & Service Center</h3>
+                            <div style="margin-top: 30px;">
+                                <div class="contact-info-item">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                    <div>
+                                        <strong>Address</strong>
+                                        Seethammapeta, Dwaraka Nagar<br>
+                                        Visakhapatnam, Andhra Pradesh
+                                    </div>
+                                </div>
+                                <div class="contact-info-item">
+                                    <i class="fa-solid fa-clock"></i>
+                                    <div>
+                                        <strong>Working Hours</strong>
+                                        Mon - Sun: 9:00 AM - 8:30 PM
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com" target="_blank" class="btn btn-outline" style="margin-top: 20px;"><i class="fa-solid fa-location-arrow"></i> Get Directions</a>
+                        </div>
+                        <div style="border-radius: 20px; overflow: hidden; min-height: 400px; height: 100%; box-shadow: var(--shadow-md); border: 1px solid var(--glass-border);">
+                            <!-- In a real scenario, style map to dark mode or filter -->
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15200.751214041164!2d83.30312061034033!3d17.729013695289945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a394336c1fffc11%3A0xc6e4ffc1db0a8504!2sDwaraka%20Nagar%2C%20Visakhapatnam%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1714316279934!5m2!1sen!2sin" width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand" style="display: flex; align-items: center; gap: 12px;">
+                        <img src="assets/logo.jpg" alt="Logo" style="height: 36px; width: auto; filter: invert(1);">
+                        <div>GURU CYCLES <span class="text-red">MART</span></div>
+                    </div>
+                    <p class="footer-desc">Your ultimate destination for premium bicycles and reliable services in Visakhapatnam. Ride beyond limits.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Bicycles</a></li>
+                        <li><a href="services.html">Service</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> Seethammapeta, Vizag</li>
+                        <li><i class="fa-solid fa-phone"></i> +91 8688750044</li>
+                        <li><i class="fa-brands fa-whatsapp"></i> WhatsApp Available</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Guru Cycles Mart. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

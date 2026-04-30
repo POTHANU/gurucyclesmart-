@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guru Cycles Mart | Premium Bicycle Dealership</title>
+    
+    <!-- Dependencies -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Mouse Glow -->
+    <div class="mouse-glow"></div>
+
+    <!-- Premium Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <h1 class="preloader-text">GURU CYCLES</h1>
+            <img src="assets/premium_dark_bike.png" class="preloader-bike" alt="Loading...">
+        </div>
+        <div class="preloader-progress-bar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="assets/logo.jpg" alt="Logo" style="height: 32px; width: auto; filter: invert(1);">
+            GURU CYCLES <span class="text-red">MART</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active">Home</a>
+            <a href="products.html" class="nav-link">Bicycles</a>
+            <a href="services.html" class="nav-link">Service & Location</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <a href="https://wa.me/918688750044" target="_blank" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Chat Now</a>
+        </div>
+    </nav>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <!-- Interactive Typographic Hero Section -->
+            <section id="hero" class="hero-section">
+                <!-- Massive Typography Background -->
+                <div class="hero-typography">
+                    <h1 class="hero-text-bg text-left">GURU</h1>
+                    <h1 class="hero-text-bg text-right">CYCLES</h1>
+                </div>
+                
+                <!-- Dynamic Bike Layer -->
+                <div class="hero-bike-container">
+                    <img src="assets/premium_dark_bike.png" alt="Premium Mountain Bike" class="hero-bike-dynamic">
+                </div>
+                
+                <!-- Foreground Content -->
+                <div class="hero-content-overlay">
+                    <div class="hero-badge">The 2026 Collection</div>
+                    <p class="hero-subtitle">Experience precision engineering and cinematic performance.</p>
+                    <a href="products.html" class="btn btn-primary">Explore Collection <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </section>
+
+            <!-- Marquee Section -->
+            <div class="marquee-section">
+                <div class="marquee-content">
+                    <h3>PREMIUM BICYCLES</h3>
+                    <h3><i class="fa-solid fa-star"></i></h3>
+                    <h3>EXPERT SERVICING</h3>
+                    <h3><i class="fa-solid fa-star"></i></h3>
+                    <h3>GENUINE SPARES</h3>
+                    <h3><i class="fa-solid fa-star"></i></h3>
+                    <h3>PREMIUM BICYCLES</h3>
+                    <h3><i class="fa-solid fa-star"></i></h3>
+                    <h3>EXPERT SERVICING</h3>
+                    <h3><i class="fa-solid fa-star"></i></h3>
+                    <h3>GENUINE SPARES</h3>
+                    <h3><i class="fa-solid fa-star"></i></h3>
+                </div>
+            </div>
+
+            <!-- Featured Showroom Section -->
+            <section class="showroom-section">
+                <div class="container">
+                    <h2 class="section-title">Featured <span class="text-red">Bicycles</span></h2>
+                    
+                    <div class="product-grid" id="productGrid">
+                        <!-- Featured products will be injected dynamically by store.js -->
+                    </div>
+
+                    <div style="text-align: center; margin-top: 80px;">
+                        <a href="products.html" class="btn btn-primary" style="padding: 16px 40px; font-size: 1.1rem;">View Full Collection <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand" style="display: flex; align-items: center; gap: 12px;">
+                        <img src="assets/logo.jpg" alt="Logo" style="height: 36px; width: auto; filter: invert(1);">
+                        <div>GURU CYCLES <span class="text-red">MART</span></div>
+                    </div>
+                    <p class="footer-desc">Your ultimate destination for premium bicycles and reliable services in Visakhapatnam. Ride beyond limits.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Bicycles</a></li>
+                        <li><a href="services.html">Service</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> Seethammapeta, Vizag</li>
+                        <li><i class="fa-solid fa-phone"></i> +91 8688750044</li>
+                        <li><i class="fa-brands fa-whatsapp"></i> WhatsApp Available</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Guru Cycles Mart. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <a href="https://wa.me/918688750044" class="fab-whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="store.js?v=4"></script>
+    <script>
+        renderStorefrontProducts(3);
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>
